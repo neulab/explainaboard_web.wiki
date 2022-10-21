@@ -1,5 +1,5 @@
 We should check at least the following things before making a release:
-* [ ] If openapi.yaml is changed, remember to update its version and the dependency in CLI 
+* [ ] If openapi.yaml is changed, remember to update its version and the `explainaboard_api_client` dependency in CLI 
 * [ ] The dataset page displays and can be scrolled through
 * [ ] The system page displays and can be scrolled through
 * [ ] Both pages above can also be viewed when not logged in (in an incognito window)
